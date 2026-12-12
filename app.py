@@ -13,7 +13,7 @@ px.defaults.template = "plotly_white"
 AZUL = "#24549C"
 VERDE = "#007F77"
 
-URL_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTwe9m8J3s4ss--9AlgWhnzEn3O0lIwn9zNVovPJVYJUFWilgwKu2rmUdxzIMSEMqALW1exzviq07QR/pub?gid=202202141&single=true&output=csv"
+URL_CSV = st.secrets["url_csv"]
 
 NOMBRES = {
     "Timestamp": "marca_temporal",
